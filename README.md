@@ -1,4 +1,8 @@
 # Customer Options
+
+> [!WARNING]
+> This repository only provides an integration for Sylius 1 and is not being actively maintained and is considered deprecated. Please find a replacement.
+
 <p align="center"><img src="https://sylius.com/assets/badge-approved-by-sylius.png" width="100px"></p>
 
 With this plugin the customer can add additional info to the product like so:
